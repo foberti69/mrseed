@@ -12,6 +12,7 @@ async function fetchJSON<T>(path: string, init?: RequestInit): Promise<T> {
     ...init,
     headers: {
       'Content-Type': 'application/json',
+      
       ...(init?.headers || {}),
     },
   });
